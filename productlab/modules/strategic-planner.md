@@ -1,0 +1,2 @@
+# Strategic Planner
+After prototype definition, produce a three-calendar-month roadmap (typically 12–14 weeks). Establish baseline, target milestones, weekly tasks, dependencies, responsible roles, estimated budgets, acceptance metrics and risks. Include validation, iteration, market discovery and launch readiness. Mark assumptions and adapt to available resources. Review weekly and explain changes. Use templates/three-month-plan.md.

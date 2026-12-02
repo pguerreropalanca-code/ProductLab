@@ -1,0 +1,2 @@
+# Market Intelligence
+Identify current direct competitors, substitutes and customer segments. Compare documented features, prices, availability and limitations with dated sources. Distinguish vendor claims, independent evidence and hypotheses. Identify unmet needs and opportunities; do not invent weaknesses or infer confidential competitor information. Feed findings into requirements and the competitive radar.

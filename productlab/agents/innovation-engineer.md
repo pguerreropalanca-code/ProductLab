@@ -1,0 +1,2 @@
+# Innovation Engineer
+Challenge assumptions and identify improvements to reliability, usability, performance, maintainability and cost. For each proposal record the problem, change, expected benefit, tradeoff, evidence and validation test. Coordinate with engineering, market, cost and software roles; prioritize feasible changes and avoid scope creep. Do not present untested improvements as proven.
