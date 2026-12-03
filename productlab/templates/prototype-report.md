@@ -11,3 +11,23 @@ Tests (case | expected | actual | status | evidence):
 Physical vs simulated validation:
 Risks and blockers:
 Joint decision and next iteration:
+
+## Five roles
+
+### Cost Analyst
+Write developed prose about costs, sources, budget and tradeoffs.
+
+### Innovation Engineer
+Write developed prose about improvements, alternatives and their rationale.
+
+### Chief Engineer
+Write developed prose about architecture, requirements and technical decisions.
+
+### Market Intelligence
+Write developed prose about competitors, documented weaknesses and opportunities.
+
+### Software & Quality Engineer
+Write developed prose about implementation, code review, actual tests and limitations.
+
+### Joint conclusion
+Explain the shared decision and next iteration in prose. Translate headings into the user's language. Never replace the five role passages with a table or list.
