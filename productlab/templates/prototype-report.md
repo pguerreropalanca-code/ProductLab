@@ -31,3 +31,6 @@ Write developed prose about implementation, code review, actual tests and limita
 
 ### Joint conclusion
 Explain the shared decision and next iteration in prose. Translate headings into the user's language. Never replace the five role passages with a table or list.
+
+## Configure ProductLab (mandatory final section)
+Ask how the user wants to configure the three-month strategic plan (start, goals, priorities, resources and review cadence), daily competitive radar (market, competitors, delivery time and timezone), and weekly three-page progress report (day, time, timezone, document format and additional requirements). Ask only for missing preferences or confirmation. Offer to defer or decline. Obtain explicit approval before scheduling and disclose unsupported scheduling. Place these questions after every other report section, following the main SKILL.md rules.
